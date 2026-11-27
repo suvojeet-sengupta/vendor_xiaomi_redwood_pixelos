@@ -18949,12 +18949,6 @@ cc_prebuilt_library_shared {
     soc_specific: true,
 }
 
-}
-
-}
-
-}
-
 cc_prebuilt_library_shared {
     name: "vendor.display.color@1.0",
     owner: "xiaomi",
@@ -23589,8 +23583,6 @@ dex_import {
     system_ext_specific: true,
 }
 
-}
-
 prebuilt_etc_xml {
     name: "manifest_android.hardware.drm@1.3-service.widevine.xml",
     owner: "xiaomi",
@@ -24098,8 +24090,6 @@ cc_prebuilt_binary {
     prefer: true,
     relative_install_path: "hw",
     soc_specific: true,
-}
-
 }
 
 cc_prebuilt_binary {
